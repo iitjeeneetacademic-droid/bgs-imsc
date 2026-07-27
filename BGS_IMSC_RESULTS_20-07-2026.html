@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BGS-IMSC INSTITUTE, MANDYA — I PUC KCET-1 Score Card</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#070b14;
+    --bg2:#0e1729;
+    --glow:#13c2c2;
+    --glow2:#4f7cff;
+    --card:#0f1826;
+    --card-border:rgba(255,255,255,0.08);
+    --ink:#eef2fb;
+    --ink-soft:#aeb9d0;
+    --muted:#6b778f;
+    --chip:#141f30;
+    --accent:#13c2c2;
+    --accent2:#4f7cff;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{
+    font-family:'Plus Jakarta Sans',sans-serif;
+    min-height:100vh;
+    background:
+      radial-gradient(900px 500px at 15% -10%, rgba(79,124,255,0.22), transparent 60%),
+      radial-gradient(800px 500px at 90% 0%, rgba(19,194,194,0.20), transparent 55%),
+      linear-gradient(180deg, var(--bg2), var(--bg) 60%);
+    color:var(--ink);
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    padding:44px 18px 60px;
+  }
+  .wrap{width:100%;max-width:640px;}
+
+  /* Header */
+  .brand{text-align:center;margin-bottom:8px;}
+  .crest{
+    width:64px;height:64px;margin:0 auto 16px;
+    border-radius:20px;
+    background:linear-gradient(135deg,var(--accent),var(--accent2));
+    display:flex;align-items:center;justify-content:center;
+    font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:1.5rem;color:#04121f;
+    box-shadow:0 10px 30px rgba(19,194,194,0.35);
+  }
+  .brand h1{
+    font-family:'Space Grotesk',sans-serif;
+    font-weight:700;
+    font-size:1.9rem;
+    letter-spacing:-0.4px;
+    line-height:1.15;
+    background:linear-gradient(180deg,#ffffff,#c7d2ea);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .subline{color:var(--ink-soft);font-size:0.9rem;margin-top:6px;font-weight:500;}
+  .badge-pill{
+    display:inline-flex;align-items:center;gap:8px;
+    margin-top:18px;
+    padding:9px 18px;
+    border-radius:999px;
+    border:1px solid rgba(19,194,194,0.35);
+    background:rgba(19,194,194,0.08);
+    font-family:'Space Grotesk',sans-serif;
+    font-weight:600;
+    font-size:0.78rem;
+    letter-spacing:0.6px;
+    color:#8ff0f0;
+  }
+  .badge-pill .dot{width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 10px var(--accent);}
+
+  /* Card */
+  .card{
+    position:relative;
+    background:linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.01));
+    border:1px solid var(--card-border);
+    border-radius:24px;
+    padding:24px;
+    margin-top:26px;
+    backdrop-filter:blur(14px);
+    box-shadow:0 30px 80px rgba(0,0,0,0.55);
+    overflow:hidden;
+  }
+  .card::before{
+    content:"";position:absolute;inset:0;border-radius:24px;padding:1px;
+    background:linear-gradient(135deg, rgba(19,194,194,0.5), transparent 40%, rgba(79,124,255,0.5));
+    -webkit-mask:linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    -webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none;opacity:0.6;
+  }
+
+  .search-row{display:flex;gap:10px;position:relative;z-index:1;}
+  .input-wrap{flex:1;position:relative;}
+  .input-wrap svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);opacity:0.55;}
+  .search-row input{
+    width:100%;
+    padding:14px 16px 14px 42px;
+    border-radius:14px;
+    border:1px solid rgba(255,255,255,0.10);
+    background:rgba(255,255,255,0.03);
+    font-size:0.95rem;
+    font-family:'Plus Jakarta Sans',sans-serif;
+    color:var(--ink);
+    outline:none;
+    text-transform:uppercase;
+    transition:border .2s, box-shadow .2s;
+  }
+  .search-row input::placeholder{color:#5c6884;text-transform:none;}
+  .search-row input:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(19,194,194,0.18);}
+  .btn{
+    padding:14px 20px;
+    border-radius:14px;
+    border:none;
+    font-family:'Space Grotesk',sans-serif;
+    font-weight:600;
+    font-size:0.9rem;
+    cursor:pointer;
+    white-space:nowrap;
+    transition:transform .12s, filter .2s;
+  }
+  .btn:active{transform:translateY(1px);}
+  .btn-search{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#04121f;}
+  .btn-search:hover{filter:brightness(1.08);}
+  .btn-print{background:rgba(255,255,255,0.08);color:var(--ink);border:1px solid rgba(255,255,255,0.12);}
+  .btn-print:hover{background:rgba(255,255,255,0.14);}
+
+  .error{
+    display:none;
+    margin-top:14px;
+    padding:11px 14px;
+    border-radius:12px;
+    background:rgba(255,90,110,0.10);
+    border:1px solid rgba(255,90,110,0.35);
+    color:#ff9aa8;
+    font-size:0.83rem;
+    position:relative;z-index:1;
+  }
+
+  /* Result */
+  .result{display:none;margin-top:22px;position:relative;z-index:1;}
+  .result-header{display:flex;align-items:center;gap:15px;padding-bottom:18px;border-bottom:1px solid rgba(255,255,255,0.08);}
+  .avatar{
+    width:56px;height:56px;border-radius:16px;
+    background:linear-gradient(135deg,var(--accent),var(--accent2));
+    color:#04121f;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:1.2rem;
+    display:flex;align-items:center;justify-content:center;flex-shrink:0;
+    box-shadow:0 8px 22px rgba(79,124,255,0.35);
+  }
+  .result-header .rname{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:1.2rem;color:var(--ink);}
+  .result-header .rmeta{color:var(--muted);font-size:0.85rem;margin-top:3px;letter-spacing:0.3px;}
+
+  .subject-grid{
+    display:grid;
+    grid-template-columns:1fr;
+    gap:12px;
+    margin-top:20px;
+  }
+  .subject-box{
+    position:relative;
+    border:1px solid rgba(255,255,255,0.08);
+    border-radius:16px;
+    padding:16px 16px 15px;
+    background:linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.01));
+    overflow:hidden;
+  }
+  .subject-box::after{
+    content:"";position:absolute;left:0;top:0;bottom:0;width:4px;
+    background:linear-gradient(180deg,var(--accent),var(--accent2));
+    opacity:0.85;
+  }
+  .subject-box .label{color:var(--ink-soft);font-size:0.72rem;text-transform:uppercase;letter-spacing:0.6px;font-weight:600;}
+  .subject-box .value{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:1.7rem;color:#ffc93c;margin-top:6px;line-height:1;text-shadow:0 0 18px rgba(255,201,60,0.35);}
+  .subject-box .value .slash{color:var(--muted);font-size:1rem;font-weight:500;}
+  .subject-box .maxline{color:var(--muted);font-size:0.75rem;margin-top:5px;}
+  .subject-box.absent::after{background:linear-gradient(180deg,#f0a33c,#e0724a);}
+  .subject-box.absent .value{color:#f4b45f;}
+
+  .back-link{
+    display:inline-flex;align-items:center;gap:6px;margin-top:20px;color:var(--ink-soft);
+    font-size:0.86rem;font-weight:600;cursor:pointer;
+  }
+  .back-link:hover{color:var(--accent);}
+
+  .footer{text-align:center;margin-top:26px;color:#586179;font-size:0.8rem;}
+  .footer b{color:#9fb0d0;}
+
+  @media print{
+    body{background:#fff;color:#000;padding:0;}
+    .brand h1{color:#000;-webkit-text-fill-color:#000;}
+    .subline,.footer{color:#000;}
+    .badge-pill{border-color:#000;color:#000;background:none;}
+    .search-row,.back-link{display:none !important;}
+    .card{box-shadow:none;border:1px solid #ccc;background:#fff;backdrop-filter:none;}
+    .card::before{display:none;}
+    .subject-box{background:#fff;}
+    .subject-box .value{color:#b8860b;text-shadow:none;}
+    .avatar{color:#fff;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand">
+    <div class="crest">BGS</div>
+    <h1>BGS-IMSC INSTITUTE, MANDYA</h1>
+    <div class="badge-pill"><span class="dot"></span>IPUC AND IIPUC JEE-NEET SCORE CARD &middot; 20-07-2026</div>
+  </div>
+
+  <div class="card">
+    <div class="search-row" id="searchRow">
+      <div class="input-wrap">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8ff0f0" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="text" id="rollInput" placeholder="Enter Father Mobile Number" autocomplete="off">
+      </div>
+      <button class="btn btn-search" onclick="lookupResult()">Search</button>
+      <button class="btn btn-print" id="printBtn" onclick="window.print()" style="display:none;">Print</button>
+    </div>
+    <div class="error" id="errorMsg">No record found for this Father Mobile Number. Please check and try again.</div>
+
+    <div class="result" id="resultPanel">
+      <div class="result-header">
+        <div class="avatar" id="rAvatar"></div>
+        <div>
+          <div class="rname" id="rName"></div>
+          <div class="rmeta" id="rMeta"></div>
+        </div>
+      </div>
+      <div class="subject-grid" id="subjectGrid"></div>
+      <span class="back-link" onclick="resetForm()">&larr; Check another result</span>
+    </div>
+  </div>
+
+  <div class="footer">Vidhyaa Cyber &middot; <b>myresultsin</b></div>
+</div>
+
+<script>
+const students = [{"roll": "8861740307", "name": "BHARATH G L", "category": "IIPUC NEET", "subjects": [{"name": "PHYSICS", "marks": 21, "max": 180}, {"name": "CHEMISTRY", "marks": 14, "max": 180}, {"name": "Biology", "marks": 59, "max": 360}, {"name": "TOTAL", "marks": 94, "max": 720}]}, {"roll": "9902316908", "name": "BINDU", "category": "IIPUC NEET", "subjects": [{"name": "PHYSICS", "marks": 34, "max": 180}, {"name": "CHEMISTRY", "marks": 22, "max": 180}, {"name": "Biology", "marks": 135, "max": 360}, {"name": "TOTAL", "marks": 191, "max": 720}]}, {"roll": "9449746642", "name": "DHANYA D", "category": "IIPUC NEET", "subjects": [{"name": "PHYSICS", "marks": 42, "max": 180}, {"name": "CHEMISTRY", "marks": 57, "max": 180}, {"name": "Biology", "marks": 174, "max": 360}, {"name": "TOTAL", "marks": 273, "max": 720}]}, {"roll": "8105626832", "name": "DHRUTHI T C", "category": "IIPUC NEET", "subjects": [{"name": "PHYSICS", "marks": 55, "max": 180}, {"name": "CHEMISTRY", "marks": 38, "max": 180}, {"name": "Biology", "marks": 246, "max": 360}, {"name": "TOTAL", "marks": 339, "max": 720}]}, {"roll": "9148773555", "name": "GAGANA M U", "category": "IIPUC NEET", "subjects": [{"name": "PHYSICS", "marks": 18, "max": 180}, {"name": "CHEMISTRY", "marks": 24, "max": 180}, {"name": "Biology", "marks": 108, "max": 360}, {"name": "TOTAL", "marks": 150, "max": 720}]}, {"roll": "9606501346", "name": "GIRISH G M", "category": "IIPUC NEET", "subjects": [{"name": "PHYSICS", "marks": 53, "max": 180}, {"name": "CHEMISTRY", "marks": 45, "max": 180}, {"name": "Biology", "marks": 185, "max": 360}, {"name": "TOTAL", "marks": 283, "max": 720}]}, {"roll": "9482463055", "name": "JAHANAVI M C", "category": "IIPUC NEET", "subjects": [{"name": "PHYSICS", "marks": 117, "max": 180}, {"name": "CHEMISTRY", "marks": 87, "max": 180}, {"name": "Biology", "marks": 295, "max": 360}, {"name": "TOTAL", "marks": 499, "max": 720}]}, {"roll": "8217661736", "name": "KARTHIK GOWDA H B", "category": "IIPUC NEET", "subjects": [{"name": "PHYSICS", "marks": "AB", "max": 180}, {"name": "CHEMISTRY", "marks": "AB", "max": 180}, {"name": "Biology", "marks": "AB", "max": 360}, {"name": "TOTAL", "marks": "AB", "max": 720}]}, {"roll": "9916654746", "name": "KAVANA U R", "category": "IIPUC NEET", "subjects": [{"name": "PHYSICS", "marks": 58, "max": 180}, {"name": "CHEMISTRY", "marks": 21, "max": 180}, {"name": "Biology", "marks": 198, "max": 360}, {"name": "TOTAL", "marks": 277, "max": 720}]}, {"roll": "9972304719", "name": "KIRANMAYI L", "category": "IIPUC NEET", "subjects": [{"name": "PHYSICS", "marks": 63, "max": 180}, {"name": "CHEMISTRY", "marks": 74, "max": 180}, {"name": "Biology", "marks": 204, "max": 360}, {"name": "TOTAL", "marks": 341, "max": 720}]}, {"roll": "9620816139", "name": "KOMALA K", "category": "IIPUC NEET", "subjects": [{"name": "PHYSICS", "marks": 11, "max": 180}, {"name": "CHEMISTRY", "marks": 29, "max": 180}, {"name": "Biology", "marks": 145, "max": 360}, {"name": "TOTAL", "marks": 185, "max": 720}]}, {"roll": "9164714730", "name": "MANASWI S KANTH", "category": "IIPUC NEET", "subjects": [{"name": "PHYSICS", "marks": 90, "max": 180}, {"name": "CHEMISTRY", "marks": 60, "max": 180}, {"name": "Biology", "marks": 115, "max": 360}, {"name": "TOTAL", "marks": 265, "max": 720}]}, {"roll": "6361351498", "name": "MANYA P", "category": "IIPUC NEET", "subjects": [{"name": "PHYSICS", "marks": 104, "max": 180}, {"name": "CHEMISTRY", "marks": 98, "max": 180}, {"name": "Biology", "marks": 288, "max": 360}, {"name": "TOTAL", "marks": 490, "max": 720}]}, {"roll": "9740660267", "name": "NAYANA M R", "category": "IIPUC NEET", "subjects": [{"name": "PHYSICS", "marks": "AB", "max": 180}, {"name": "CHEMISTRY", "marks": "AB", "max": 180}, {"name": "Biology", "marks": "AB", "max": 360}, {"name": "TOTAL", "marks": "AB", "max": 720}]}, {"roll": "9742115480", "name": "PARINITHA K S", "category": "IIPUC NEET", "subjects": [{"name": "PHYSICS", "marks": 43, "max": 180}, {"name": "CHEMISTRY", "marks": 47, "max": 180}, {"name": "Biology", "marks": 163, "max": 360}, {"name": "TOTAL", "marks": 253, "max": 720}]}, {"roll": "8892432134", "name": "PAVAN K H", "category": "IIPUC NEET", "subjects": [{"name": "PHYSICS", "marks": 8, "max": 180}, {"name": "CHEMISTRY", "marks": 5, "max": 180}, {"name": "Biology", "marks": 38, "max": 360}, {"name": "TOTAL", "marks": 51, "max": 720}]}, {"roll": "9964665667", "name": "PRAJWAL M J", "category": "IIPUC NEET", "subjects": [{"name": "PHYSICS", "marks": 0, "max": 180}, {"name": "CHEMISTRY", "marks": 0, "max": 180}, {"name": "Biology", "marks": 85, "max": 360}, {"name": "TOTAL", "marks": 85, "max": 720}]}, {"roll": "9036898560", "name": "PREKSHA B M", "category": "IIPUC NEET", "subjects": [{"name": "PHYSICS", "marks": 12, "max": 180}, {"name": "CHEMISTRY", "marks": 26, "max": 180}, {"name": "Biology", "marks": 179, "max": 360}, {"name": "TOTAL", "marks": 217, "max": 720}]}, {"roll": "9620067969", "name": "PRIYADARSHINI K N", "category": "IIPUC NEET", "subjects": [{"name": "PHYSICS", "marks": 27, "max": 180}, {"name": "CHEMISTRY", "marks": 13, "max": 180}, {"name": "Biology", "marks": 103, "max": 360}, {"name": "TOTAL", "marks": 143, "max": 720}]}, {"roll": "9663047020", "name": "PRUTHVIK R", "category": "IIPUC NEET", "subjects": [{"name": "PHYSICS", "marks": 63, "max": 180}, {"name": "CHEMISTRY", "marks": 28, "max": 180}, {"name": "Biology", "marks": 145, "max": 360}, {"name": "TOTAL", "marks": 236, "max": 720}]}, {"roll": "9482084791", "name": "SAMYAMA B S", "category": "IIPUC NEET", "subjects": [{"name": "PHYSICS", "marks": 46, "max": 180}, {"name": "CHEMISTRY", "marks": 25, "max": 180}, {"name": "Biology", "marks": 135, "max": 360}, {"name": "TOTAL", "marks": 206, "max": 720}]}, {"roll": "6360128936", "name": "SANIKA K P", "category": "IIPUC NEET", "subjects": [{"name": "PHYSICS", "marks": 45, "max": 180}, {"name": "CHEMISTRY", "marks": 20, "max": 180}, {"name": "Biology", "marks": 166, "max": 360}, {"name": "TOTAL", "marks": 231, "max": 720}]}, {"roll": "9980640607", "name": "SINCHANA R", "category": "IIPUC NEET", "subjects": [{"name": "PHYSICS", "marks": 30, "max": 180}, {"name": "CHEMISTRY", "marks": 37, "max": 180}, {"name": "Biology", "marks": 125, "max": 360}, {"name": "TOTAL", "marks": 192, "max": 720}]}, {"roll": "9916664292", "name": "THRUPTHI M", "category": "IIPUC NEET", "subjects": [{"name": "PHYSICS", "marks": 16, "max": 180}, {"name": "CHEMISTRY", "marks": 15, "max": 180}, {"name": "Biology", "marks": 145, "max": 360}, {"name": "TOTAL", "marks": 176, "max": 720}]}, {"roll": "8884899090", "name": "VEDIKA D Y", "category": "IIPUC NEET", "subjects": [{"name": "PHYSICS", "marks": 6, "max": 180}, {"name": "CHEMISTRY", "marks": 23, "max": 180}, {"name": "Biology", "marks": 139, "max": 360}, {"name": "TOTAL", "marks": 168, "max": 720}]}, {"roll": "9964909610", "name": "YAMUNA H J", "category": "IIPUC NEET", "subjects": [{"name": "PHYSICS", "marks": 64, "max": 180}, {"name": "CHEMISTRY", "marks": 50, "max": 180}, {"name": "Biology", "marks": 257, "max": 360}, {"name": "TOTAL", "marks": 371, "max": 720}]}, {"roll": "9844463557", "name": "DURGAMBIKA K G", "category": "IIPUC JEE", "subjects": [{"name": "PHYSICS", "marks": 16, "max": 100}, {"name": "Mathematics", "marks": 18, "max": 100}, {"name": "CHEMISTRY", "marks": 56, "max": 100}, {"name": "TOTAL", "marks": 90, "max": 300}]}, {"roll": "8660731438", "name": "JEEVITHA S", "category": "IIPUC JEE", "subjects": [{"name": "PHYSICS", "marks": -11, "max": 100}, {"name": "Mathematics", "marks": 16, "max": 100}, {"name": "CHEMISTRY", "marks": 5, "max": 100}, {"name": "TOTAL", "marks": 10, "max": 300}]}, {"roll": "9243968082", "name": "N S NAGAVASUNDHARA", "category": "IIPUC JEE", "subjects": [{"name": "PHYSICS", "marks": 6, "max": 100}, {"name": "Mathematics", "marks": 13, "max": 100}, {"name": "CHEMISTRY", "marks": 22, "max": 100}, {"name": "TOTAL", "marks": 41, "max": 300}]}, {"roll": "8867825787", "name": "NAKUL YADAV R", "category": "IIPUC JEE", "subjects": [{"name": "PHYSICS", "marks": 19, "max": 100}, {"name": "Mathematics", "marks": 5, "max": 100}, {"name": "CHEMISTRY", "marks": 22, "max": 100}, {"name": "TOTAL", "marks": 46, "max": 300}]}, {"roll": "9945471571", "name": "PUTTE GOWDA D J", "category": "IIPUC JEE", "subjects": [{"name": "PHYSICS", "marks": -5, "max": 100}, {"name": "Mathematics", "marks": -10, "max": 100}, {"name": "CHEMISTRY", "marks": 3, "max": 100}, {"name": "TOTAL", "marks": -12, "max": 300}]}, {"roll": "9008237228", "name": "SRINIVAS", "category": "IIPUC JEE", "subjects": [{"name": "PHYSICS", "marks": 18, "max": 100}, {"name": "Mathematics", "marks": 48, "max": 100}, {"name": "CHEMISTRY", "marks": 27, "max": 100}, {"name": "TOTAL", "marks": 93, "max": 300}]}, {"roll": "9972687448", "name": "TANUSHREE B S", "category": "IIPUC JEE", "subjects": [{"name": "PHYSICS", "marks": 13, "max": 100}, {"name": "Mathematics", "marks": 32, "max": 100}, {"name": "CHEMISTRY", "marks": 18, "max": 100}, {"name": "TOTAL", "marks": 63, "max": 300}]}, {"roll": "9741429424", "name": "BHAVANA K N", "category": "IPUC NEET", "subjects": [{"name": "PHYSICS", "marks": 26, "max": 180}, {"name": "CHEMISTRY", "marks": 28, "max": 180}, {"name": "BIOLOGY", "marks": 145, "max": 360}, {"name": "TOTAL", "marks": 199, "max": 720}]}, {"roll": "9741520385", "name": "BHAVYA", "category": "IPUC NEET", "subjects": [{"name": "PHYSICS", "marks": 18, "max": 180}, {"name": "CHEMISTRY", "marks": 34, "max": 180}, {"name": "BIOLOGY", "marks": 86, "max": 360}, {"name": "TOTAL", "marks": 138, "max": 720}]}, {"roll": "9449246615", "name": "BRUNDA H B", "category": "IPUC NEET", "subjects": [{"name": "PHYSICS", "marks": 23, "max": 180}, {"name": "CHEMISTRY", "marks": 37, "max": 180}, {"name": "BIOLOGY", "marks": 197, "max": 360}, {"name": "TOTAL", "marks": 257, "max": 720}]}, {"roll": "9845107969", "name": "CHAITHANYA H L", "category": "IPUC NEET", "subjects": [{"name": "PHYSICS", "marks": 41, "max": 180}, {"name": "CHEMISTRY", "marks": 38, "max": 180}, {"name": "BIOLOGY", "marks": 132, "max": 360}, {"name": "TOTAL", "marks": 211, "max": 720}]}, {"roll": "8105056922", "name": "CHARANGOWDA D S", "category": "IPUC NEET", "subjects": [{"name": "PHYSICS", "marks": 40, "max": 180}, {"name": "CHEMISTRY", "marks": 30, "max": 180}, {"name": "BIOLOGY", "marks": 129, "max": 360}, {"name": "TOTAL", "marks": 199, "max": 720}]}, {"roll": "9731353312", "name": "DEEKSHA D S", "category": "IPUC NEET", "subjects": [{"name": "PHYSICS", "marks": "4O", "max": 180}, {"name": "CHEMISTRY", "marks": 25, "max": 180}, {"name": "BIOLOGY", "marks": 130, "max": 360}, {"name": "TOTAL", "marks": 155, "max": 720}]}, {"roll": "9611241313", "name": "DHANYATHA H S", "category": "IPUC NEET", "subjects": [{"name": "PHYSICS", "marks": 41, "max": 180}, {"name": "CHEMISTRY", "marks": 37, "max": 180}, {"name": "BIOLOGY", "marks": 171, "max": 360}, {"name": "TOTAL", "marks": 249, "max": 720}]}, {"roll": "9844619909", "name": "DIVYASHREE I H", "category": "IPUC NEET", "subjects": [{"name": "PHYSICS", "marks": 7, "max": 180}, {"name": "CHEMISTRY", "marks": 44, "max": 180}, {"name": "BIOLOGY", "marks": 222, "max": 360}, {"name": "TOTAL", "marks": 273, "max": 720}]}, {"roll": "9945535301", "name": "DRUPAD M S", "category": "IPUC NEET", "subjects": [{"name": "PHYSICS", "marks": 29, "max": 180}, {"name": "CHEMISTRY", "marks": 33, "max": 180}, {"name": "BIOLOGY", "marks": 131, "max": 360}, {"name": "TOTAL", "marks": 193, "max": 720}]}, {"roll": "9448600590", "name": "GANAVI H", "category": "IPUC NEET", "subjects": [{"name": "PHYSICS", "marks": 14, "max": 180}, {"name": "CHEMISTRY", "marks": 38, "max": 180}, {"name": "BIOLOGY", "marks": 85, "max": 360}, {"name": "TOTAL", "marks": 137, "max": 720}]}, {"roll": "9731790870", "name": "HARSHAPRADHA K S", "category": "IPUC NEET", "subjects": [{"name": "PHYSICS", "marks": 43, "max": 180}, {"name": "CHEMISTRY", "marks": 31, "max": 180}, {"name": "BIOLOGY", "marks": 141, "max": 360}, {"name": "TOTAL", "marks": 215, "max": 720}]}, {"roll": "7829526693", "name": "S M HARSHITHA", "category": "IPUC NEET", "subjects": [{"name": "PHYSICS", "marks": 25, "max": 180}, {"name": "CHEMISTRY", "marks": 60, "max": 180}, {"name": "BIOLOGY", "marks": 136, "max": 360}, {"name": "TOTAL", "marks": 221, "max": 720}]}, {"roll": "9844145174", "name": "HRUTHIK U", "category": "IPUC NEET", "subjects": [{"name": "PHYSICS", "marks": 25, "max": 180}, {"name": "CHEMISTRY", "marks": 35, "max": 180}, {"name": "BIOLOGY", "marks": 90, "max": 360}, {"name": "TOTAL", "marks": 150, "max": 720}]}, {"roll": "9900300149", "name": "K C DEVAKI", "category": "IPUC NEET", "subjects": [{"name": "PHYSICS", "marks": 25, "max": 180}, {"name": "CHEMISTRY", "marks": 45, "max": 180}, {"name": "BIOLOGY", "marks": 197, "max": 360}, {"name": "TOTAL", "marks": 267, "max": 720}]}, {"roll": "9008820851", "name": "KISHOR A", "category": "IPUC NEET", "subjects": [{"name": "PHYSICS", "marks": 14, "max": 180}, {"name": "CHEMISTRY", "marks": 39, "max": 180}, {"name": "BIOLOGY", "marks": 133, "max": 360}, {"name": "TOTAL", "marks": 186, "max": 720}]}, {"roll": "8105257225", "name": "KHUSHI K S", "category": "IPUC NEET", "subjects": [{"name": "PHYSICS", "marks": 49, "max": 180}, {"name": "CHEMISTRY", "marks": 68, "max": 180}, {"name": "BIOLOGY", "marks": 242, "max": 360}, {"name": "TOTAL", "marks": 359, "max": 720}]}, {"roll": "9740942120", "name": "KUSUMA G J", "category": "IPUC NEET", "subjects": [{"name": "PHYSICS", "marks": 50, "max": 180}, {"name": "CHEMISTRY", "marks": 30, "max": 180}, {"name": "BIOLOGY", "marks": 150, "max": 360}, {"name": "TOTAL", "marks": 230, "max": 720}]}, {"roll": "7760454530", "name": "LAKSHMI T J", "category": "IPUC NEET", "subjects": [{"name": "PHYSICS", "marks": 14, "max": 180}, {"name": "CHEMISTRY", "marks": 29, "max": 180}, {"name": "BIOLOGY", "marks": 110, "max": 360}, {"name": "TOTAL", "marks": 153, "max": 720}]}, {"roll": "9482883630", "name": "LAVANYA M M", "category": "IPUC NEET", "subjects": [{"name": "PHYSICS", "marks": 32, "max": 180}, {"name": "CHEMISTRY", "marks": 41, "max": 180}, {"name": "BIOLOGY", "marks": 193, "max": 360}, {"name": "TOTAL", "marks": 266, "max": 720}]}, {"roll": "7259910047", "name": "LOCHAN H", "category": "IPUC NEET", "subjects": [{"name": "PHYSICS", "marks": 35, "max": 180}, {"name": "CHEMISTRY", "marks": 30, "max": 180}, {"name": "BIOLOGY", "marks": 112, "max": 360}, {"name": "TOTAL", "marks": 177, "max": 720}]}, {"roll": "9620197549", "name": "MOHITH S MAYAKARA", "category": "IPUC NEET", "subjects": [{"name": "PHYSICS", "marks": 37, "max": 180}, {"name": "CHEMISTRY", "marks": 31, "max": 180}, {"name": "BIOLOGY", "marks": 178, "max": 360}, {"name": "TOTAL", "marks": 246, "max": 720}]}, {"roll": "9986557155", "name": "MONIKA", "category": "IPUC NEET", "subjects": [{"name": "PHYSICS", "marks": 18, "max": 180}, {"name": "CHEMISTRY", "marks": 42, "max": 180}, {"name": "BIOLOGY", "marks": 133, "max": 360}, {"name": "TOTAL", "marks": 193, "max": 720}]}, {"roll": "8618970143", "name": "POORVIKA H P", "category": "IPUC NEET", "subjects": [{"name": "PHYSICS", "marks": 51, "max": 180}, {"name": "CHEMISTRY", "marks": 68, "max": 180}, {"name": "BIOLOGY", "marks": 206, "max": 360}, {"name": "TOTAL", "marks": 325, "max": 720}]}, {"roll": "7353292551", "name": "PRAJWAL V P", "category": "IPUC NEET", "subjects": [{"name": "PHYSICS", "marks": 30, "max": 180}, {"name": "CHEMISTRY", "marks": 50, "max": 180}, {"name": "BIOLOGY", "marks": 106, "max": 360}, {"name": "TOTAL", "marks": 186, "max": 720}]}, {"roll": "9901013155", "name": "PREETHAM H N", "category": "IPUC NEET", "subjects": [{"name": "PHYSICS", "marks": 11, "max": 180}, {"name": "CHEMISTRY", "marks": 46, "max": 180}, {"name": "BIOLOGY", "marks": 102, "max": 360}, {"name": "TOTAL", "marks": 159, "max": 720}]}, {"roll": "8748834482", "name": "PRIYANKA M", "category": "IPUC NEET", "subjects": [{"name": "PHYSICS", "marks": 58, "max": 180}, {"name": "CHEMISTRY", "marks": 49, "max": 180}, {"name": "BIOLOGY", "marks": 209, "max": 360}, {"name": "TOTAL", "marks": 316, "max": 720}]}, {"roll": "8971502711", "name": "RACHANA A R", "category": "IPUC NEET", "subjects": [{"name": "PHYSICS", "marks": 44, "max": 180}, {"name": "CHEMISTRY", "marks": 54, "max": 180}, {"name": "BIOLOGY", "marks": 249, "max": 360}, {"name": "TOTAL", "marks": 347, "max": 720}]}, {"roll": "7760758488", "name": "RANGASWAMY R", "category": "IPUC NEET", "subjects": [{"name": "PHYSICS", "marks": 45, "max": 180}, {"name": "CHEMISTRY", "marks": 57, "max": 180}, {"name": "BIOLOGY", "marks": 128, "max": 360}, {"name": "TOTAL", "marks": 230, "max": 720}]}, {"roll": "9845655140", "name": "RANJAN GOWDA U S", "category": "IPUC NEET", "subjects": [{"name": "PHYSICS", "marks": 44, "max": 180}, {"name": "CHEMISTRY", "marks": 47, "max": 180}, {"name": "BIOLOGY", "marks": 201, "max": 360}, {"name": "TOTAL", "marks": 292, "max": 720}]}, {"roll": "9964307778", "name": "SAMANVITHA H V", "category": "IPUC NEET", "subjects": [{"name": "PHYSICS", "marks": 45, "max": 180}, {"name": "CHEMISTRY", "marks": 44, "max": 180}, {"name": "BIOLOGY", "marks": 167, "max": 360}, {"name": "TOTAL", "marks": 256, "max": 720}]}, {"roll": "9880548680", "name": "SANIKA R D", "category": "IPUC NEET", "subjects": [{"name": "PHYSICS", "marks": 46, "max": 180}, {"name": "CHEMISTRY", "marks": 15, "max": 180}, {"name": "BIOLOGY", "marks": 181, "max": 360}, {"name": "TOTAL", "marks": 242, "max": 720}]}, {"roll": "9964599426", "name": "SANKALPA K S", "category": "IPUC NEET", "subjects": [{"name": "PHYSICS", "marks": 57, "max": 180}, {"name": "CHEMISTRY", "marks": 36, "max": 180}, {"name": "BIOLOGY", "marks": 134, "max": 360}, {"name": "TOTAL", "marks": 227, "max": 720}]}, {"roll": "7892290773", "name": "SANVI M H", "category": "IPUC NEET", "subjects": [{"name": "PHYSICS", "marks": 29, "max": 180}, {"name": "CHEMISTRY", "marks": 45, "max": 180}, {"name": "BIOLOGY", "marks": 160, "max": 360}, {"name": "TOTAL", "marks": 234, "max": 720}]}, {"roll": "8095189368", "name": "SHISHIRA L S", "category": "IPUC NEET", "subjects": [{"name": "PHYSICS", "marks": 15, "max": 180}, {"name": "CHEMISTRY", "marks": 43, "max": 180}, {"name": "BIOLOGY", "marks": 197, "max": 360}, {"name": "TOTAL", "marks": 255, "max": 720}]}, {"roll": "9620404631", "name": "SHREYA K S", "category": "IPUC NEET", "subjects": [{"name": "PHYSICS", "marks": 31, "max": 180}, {"name": "CHEMISTRY", "marks": 47, "max": 180}, {"name": "BIOLOGY", "marks": 174, "max": 360}, {"name": "TOTAL", "marks": 252, "max": 720}]}, {"roll": "9035328576", "name": "SUHAS S MURTHY", "category": "IPUC NEET", "subjects": [{"name": "PHYSICS", "marks": 22, "max": 180}, {"name": "CHEMISTRY", "marks": 33, "max": 180}, {"name": "BIOLOGY", "marks": 162, "max": 360}, {"name": "TOTAL", "marks": 217, "max": 720}]}, {"roll": "9845442932", "name": "SUSHANTH H R", "category": "IPUC NEET", "subjects": [{"name": "PHYSICS", "marks": 0, "max": 180}, {"name": "CHEMISTRY", "marks": 30, "max": 180}, {"name": "BIOLOGY", "marks": 0, "max": 360}, {"name": "TOTAL", "marks": 30, "max": 720}]}, {"roll": "9902910993", "name": "THARUN GOWDA S", "category": "IPUC NEET", "subjects": [{"name": "PHYSICS", "marks": 84, "max": 180}, {"name": "CHEMISTRY", "marks": 53, "max": 180}, {"name": "BIOLOGY", "marks": 214, "max": 360}, {"name": "TOTAL", "marks": 351, "max": 720}]}, {"roll": "9964635548", "name": "VIDYAVATHI D", "category": "IPUC NEET", "subjects": [{"name": "PHYSICS", "marks": 30, "max": 180}, {"name": "CHEMISTRY", "marks": 26, "max": 180}, {"name": "BIOLOGY", "marks": 142, "max": 360}, {"name": "TOTAL", "marks": 198, "max": 720}]}, {"roll": "8722411378", "name": "YAMUNA J P", "category": "IPUC NEET", "subjects": [{"name": "PHYSICS", "marks": 1, "max": 180}, {"name": "CHEMISTRY", "marks": 50, "max": 180}, {"name": "BIOLOGY", "marks": 197, "max": 360}, {"name": "TOTAL", "marks": 248, "max": 720}]}, {"roll": "9743347292", "name": "YOGESH H G", "category": "IPUC NEET", "subjects": [{"name": "PHYSICS", "marks": 5, "max": 180}, {"name": "CHEMISTRY", "marks": 35, "max": 180}, {"name": "BIOLOGY", "marks": 124, "max": 360}, {"name": "TOTAL", "marks": 164, "max": 720}]}, {"roll": "9845429229", "name": "BHUVAN M R", "category": "IPUC JEE", "subjects": [{"name": "PHYSICS", "marks": 7, "max": 100}, {"name": "MATHEMATICS", "marks": 16, "max": 100}, {"name": "CHEMISTRY", "marks": 11, "max": 100}, {"name": "TOTAL", "marks": 34, "max": 300}]}, {"roll": "9632807906", "name": "HARSHITHA P", "category": "IPUC JEE", "subjects": [{"name": "PHYSICS", "marks": -2, "max": 100}, {"name": "MATHEMATICS", "marks": 0, "max": 100}, {"name": "CHEMISTRY", "marks": 9, "max": 100}, {"name": "TOTAL", "marks": 7, "max": 300}]}, {"roll": "9739205805", "name": "JITHESH GOWDA R", "category": "IPUC JEE", "subjects": [{"name": "PHYSICS", "marks": 0, "max": 100}, {"name": "MATHEMATICS", "marks": -12, "max": 100}, {"name": "CHEMISTRY", "marks": 8, "max": 100}, {"name": "TOTAL", "marks": -4, "max": 300}]}, {"roll": "9980334669", "name": "MOHITHGOWDA K T", "category": "IPUC JEE", "subjects": [{"name": "PHYSICS", "marks": 20, "max": 100}, {"name": "MATHEMATICS", "marks": -2, "max": 100}, {"name": "CHEMISTRY", "marks": 25, "max": 100}, {"name": "TOTAL", "marks": 43, "max": 300}]}, {"roll": "8867326992", "name": "PREETHAM GOWDA", "category": "IPUC JEE", "subjects": [{"name": "PHYSICS", "marks": 22, "max": 100}, {"name": "MATHEMATICS", "marks": -5, "max": 100}, {"name": "CHEMISTRY", "marks": 23, "max": 100}, {"name": "TOTAL", "marks": 40, "max": 300}]}, {"roll": "9686534789", "name": "VISHWAS GOWDA T", "category": "IPUC JEE", "subjects": [{"name": "PHYSICS", "marks": "AB", "max": 100}, {"name": "MATHEMATICS", "marks": "AB", "max": 100}, {"name": "CHEMISTRY", "marks": "AB", "max": 100}, {"name": "TOTAL", "marks": "AB", "max": 300}]}, {"roll": "8970731822", "name": "YOGESH S", "category": "IPUC JEE", "subjects": [{"name": "PHYSICS", "marks": 13, "max": 100}, {"name": "MATHEMATICS", "marks": -3, "max": 100}, {"name": "CHEMISTRY", "marks": 13, "max": 100}, {"name": "TOTAL", "marks": 23, "max": 300}]}];
+
+function initials(name){
+  const parts = name.trim().split(/\s+/);
+  let out = parts[0][0];
+  if(parts.length > 1) out += parts[1][0];
+  return out.toUpperCase();
+}
+
+function lookupResult(){
+  const val = document.getElementById('rollInput').value.trim().toUpperCase();
+  const errBox = document.getElementById('errorMsg');
+  errBox.style.display = 'none';
+  if(!val){
+    errBox.textContent = 'Please enter Father Mobile Number.';
+    errBox.style.display = 'block';
+    return;
+  }
+  const student = students.find(s => s.roll.toUpperCase() === val);
+  if(!student){
+    document.getElementById('resultPanel').style.display = 'none';
+    document.getElementById('printBtn').style.display = 'none';
+    errBox.textContent = 'No record found for this Father Mobile Number. Please check and try again.';
+    errBox.style.display = 'block';
+    return;
+  }
+  showResult(student);
+}
+
+function showResult(student){
+  document.getElementById('rAvatar').textContent = initials(student.name);
+  document.getElementById('rName').textContent = student.name;
+  document.getElementById('rMeta').textContent = 'Father Mobile No. ' + student.roll;
+
+  const grid = document.getElementById('subjectGrid');
+  grid.innerHTML = '';
+
+  student.subjects.forEach(sub => {
+    const isAbsent = (typeof sub.marks === 'string' && sub.marks.toUpperCase() === 'AB');
+    const box = document.createElement('div');
+    box.className = 'subject-box' + (isAbsent ? ' absent' : '');
+    const valueText = isAbsent
+      ? 'AB'
+      : sub.marks + '<span class="slash"> / ' + sub.max + '</span>';
+    box.innerHTML = '<div class="label">' + sub.name + '</div>' +
+                     '<div class="value">' + valueText + '</div>' +
+                     '<div class="maxline">Max marks: ' + sub.max + '</div>';
+    grid.appendChild(box);
+  });
+
+  document.getElementById('resultPanel').style.display = 'block';
+  document.getElementById('printBtn').style.display = 'inline-block';
+}
+
+function resetForm(){
+  document.getElementById('resultPanel').style.display = 'none';
+  document.getElementById('printBtn').style.display = 'none';
+  document.getElementById('rollInput').value = '';
+  document.getElementById('errorMsg').style.display = 'none';
+}
+
+document.getElementById('rollInput').addEventListener('keydown', function(e){
+  if(e.key === 'Enter') lookupResult();
+});
+</script>
+</body>
+</html>
